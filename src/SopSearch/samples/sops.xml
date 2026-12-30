@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fictional sample data. Never commit real department SOPs. -->
+<sops>
+  <sop code="IT-001" title="Password reset">
+    <body>1. Verify the caller's identity.
+2. Reset the password in the directory tool.
+3. Require a new password at next sign-in.</body>
+  </sop>
+  <sop code="IT-002" title="Nightly backup check">
+    <body>1. Open the backup log each morning.
+2. Report any failed job to the on-call technician.</body>
+  </sop>
+</sops>
